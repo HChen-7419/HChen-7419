@@ -75,4 +75,7 @@
 
 ---
 
-> 保持好奇 無限进步
+<p align="center">
+  <strong>保持好奇 無限进步</strong><br>
+  <sub>Built with intention. Refined through use.</sub>
+</p>
