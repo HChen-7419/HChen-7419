@@ -2,6 +2,12 @@
 
 写一点东西，也做自己用得上的工具。
 
+## 我的网站
+
+<div>
+  <a href="https://henry.098555.xyz/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/site-room-mobile-dark.webp"><source media="(max-width: 600px)" srcset="assets/site-room-mobile-light.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/site-room-dark.webp"><img src="assets/site-room-light.webp" width="424" alt="访问 Henry 的空间：读技术、设计和生活随笔"></picture></a><a href="https://docs.098555.xyz/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/site-docs-mobile-dark.webp"><source media="(max-width: 600px)" srcset="assets/site-docs-mobile-light.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/site-docs-dark.webp"><img src="assets/site-docs-light.webp" width="424" alt="访问 Henry 的项目文档：查看项目介绍、部署步骤和使用手册"></picture></a>
+</div>
+
 ## Henry 的空间
 
 <picture>
